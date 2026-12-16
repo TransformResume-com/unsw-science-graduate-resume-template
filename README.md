@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/unsw-science-graduate-resume-template?ref=github)
 
-![UNSW Science Graduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3c-6cb6-7205-b145-0310bdfbee56/1797154114812.webp)
+![UNSW Science Graduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c3c-6cb6-7205-b145-0310bdfbee56/1797408404759.webp)
 
 [Download the sample PDF](unsw-science-graduate-resume-template.pdf)
 
