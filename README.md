@@ -10,6 +10,14 @@
 
 A two-page resume for science students and recent graduates applying for graduate roles, research positions and honours programs. Name and contact at the top, blue section titles with a rule, then profile, education, projects, experience, activities, skills, interests and referees.
 
+## Who this is for
+
+Students and graduates of UNSW Science Graduate (UNSW) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UNSW Science Graduate resume template, UNSW Science Graduate resume, UNSW Science Graduate CV, UNSW resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
